@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&family=Exo+2:wght@300;400;600;700;800&display=swap');
+
+:root {
+  --bg-base:       #060d14;
+  --bg-panel:      #0b1825;
+  --bg-card:       #0f2030;
+  --bg-hover:      #152b40;
+  --border:        #1a3a52;
+  --border-bright: #1e4d6b;
+  --accent-blue:   #00c2ff;
+  --accent-cyan:   #00f5d4;
+  --accent-orange: #ff8c00;
+  --accent-yellow: #f5c518;
+  --ok:            #00e676;
+  --warn:          #ffab00;
+  --danger:        #ff3b3b;
+  --danger-glow:   rgba(255,59,59,0.25);
+  --text-primary:  #e8f4fd;
+  --text-secondary:#7bacc4;
+  --text-muted:    #3d6278;
+  --nav-width:     220px;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: 'Exo 2', sans-serif;
+  font-size: 14px;
+  overflow-x: hidden;
+}
+
+body {
+  background-image:
+    radial-gradient(ellipse at 20% 10%, rgba(0,194,255,0.04) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 90%, rgba(0,245,212,0.03) 0%, transparent 50%);
+}
+
+/* scrollbar */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: var(--bg-base); }
+::-webkit-scrollbar-thumb { background: var(--border-bright); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent-blue); }
+
+/* utility */
+.mono { font-family: 'Share Tech Mono', monospace; }
+.label-upper {
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 600;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.2; }
+}
+@keyframes pulse-ring {
+  0%   { transform: scale(1);   opacity: 0.8; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+@keyframes slide-in-left {
+  from { transform: translateX(-30px); opacity: 0; }
+  to   { transform: translateX(0);     opacity: 1; }
+}
+@keyframes fade-up {
+  from { transform: translateY(16px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+@keyframes scan-line {
+  0%   { top: 0%; }
+  100% { top: 100%; }
+}
+@keyframes emergency-flash {
+  0%, 100% { background: rgba(255,59,59,0.06); }
+  50%       { background: rgba(255,59,59,0.14); }
+}

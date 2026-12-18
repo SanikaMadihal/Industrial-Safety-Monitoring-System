@@ -1,0 +1,12 @@
+names:
+- Helmet
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: helmet-detection-ligfk
+  url: https://universe.roboflow.com/yolo-project-0sfck/helmet-detection-ligfk/dataset/1
+  version: 1
+  workspace: yolo-project-0sfck
+test: ../test/images
+train: ../train/images
+val: ../valid/images

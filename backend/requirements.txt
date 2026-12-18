@@ -1,0 +1,17 @@
+# Core API & Server
+fastapi==0.136.3
+uvicorn==0.48.0
+python-dotenv==1.2.2
+
+# Database (SQLite default; psycopg2-binary enables optional PostgreSQL)
+SQLAlchemy==2.0.50
+psycopg2-binary==2.9.12
+
+# IoT Communication (MQTT & Arduino Serial Bridge)
+paho-mqtt==2.1.0
+pyserial==3.5
+
+# Computer Vision & PPE Detection
+opencv-python==4.13.0.92
+ultralytics==8.4.50
+requests==2.34.0
