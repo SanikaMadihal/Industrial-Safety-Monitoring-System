@@ -1,6 +1,6 @@
-# EdgeGuard — Smart Factory Safety & PPE Monitoring System
+# EdgeGuard : Smart Factory Safety & PPE Monitoring System
 
-An **IoT–Edge–AI** industrial safety platform that combines multi-sensor environmental hazard detection (gas, flame, and water leakage) with real-time computer vision PPE compliance monitoring, local MQTT messaging, a FastAPI backend, and a React monitoring dashboard — running locally at the edge with zero cloud dependency.
+An **IoT-Edge-AI** industrial safety platform that combines multi-sensor environmental hazard detection (gas, flame, and water leakage) with real-time computer vision PPE compliance monitoring, local MQTT messaging, a FastAPI backend, and a React monitoring dashboard running locally at the edge with zero cloud dependency.
 
 ---
 
