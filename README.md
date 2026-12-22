@@ -227,7 +227,7 @@ Project/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/SanikaMadihal/Industrial_Safety_Monitoring_System
 cd <repo-folder>
 ```
 
@@ -414,11 +414,11 @@ Base URL: `http://localhost:8000` (interactive OpenAPI docs available at `http:/
 
 | Method | Endpoint | Query Params / Body | Description |
 | --- | --- | --- | --- |
-| `GET` | `/api/ppe/status` | — | Returns the latest in-memory PPE detection status |
+| `GET` | `/api/ppe/status` | - | Returns the latest in-memory PPE detection status |
 | `POST` | `/api/ppe/status` | JSON body (`violation`, `person_detected`, `helmet_detected`, `vest_detected`, `gloves_detected`, `confidence`) | Updates the latest in-memory PPE status |
 | `GET` | `/api/ppe/logs` | `limit` (default `20`) | Returns recent `PPELog` rows ordered newest first |
 | `POST` | `/api/ppe/log` | JSON body (`helmet_detected`, `vest_detected`, `gloves_detected`, `violation`, `confidence`) | Persists a new `PPELog` record to the database |
-| `GET` | `/api/ppe/stream` | — | MJPEG endpoint backed by `store_frame()` in `routers/ppe.py` (see [Known Limitations](#known-limitations--notes)) |
+| `GET` | `/api/ppe/stream` | - | MJPEG endpoint backed by `store_frame()` in `routers/ppe.py` (see [Known Limitations](#known-limitations--notes)) |
 
 ### WebSocket & Video Stream
 
@@ -480,7 +480,7 @@ Pin mappings documented in the project paper (`docs/paper/main.tex`) and circuit
 - **`backend/yolov8n.pt`**: Pretrained YOLOv8-nano COCO weights used by `backend/ppe_detection.py`.
 - **`ml/models/helmet_detection.pt`**: Custom-trained YOLOv8 helmet detection weights (~6.23 MB).
 - **`ml/datasets/helmet_model/`**: Roboflow YOLOv8 dataset (`helmet-detection-ligfk`, v1, **CC BY 4.0**), resized to 640×640 with 3× augmentation (horizontal flip, brightness ±16%, exposure ±15%):
-  - **144 total images & labels** — `train`: 126, `valid`: 12, `test`: 6
+  - **144 total images & labels** - `train`: 126, `valid`: 12, `test`: 6
   - Class: `Helmet` (`nc: 1`)
 - **`ml/camera_test.py`**: Standalone script that captures webcam frames and sends them to Roboflow's serverless API (`helmet-detection-ligfk/4`).
 
@@ -507,7 +507,7 @@ The metrics and plots below are taken from the accompanying prototype evaluation
 ### YOLOv8-nano PPE Detection Accuracy (200 Test Frames, `conf = 0.5`)
 
 Reported across three lighting conditions:
-- **Person detection**: 98% (Bright), 97% (Normal), 94% (Dim) — **96.5% overall**
+- **Person detection**: 98% (Bright), 97% (Normal), 94% (Dim) - **96.5% overall**
 - **Helmet detection**: 91% (Bright), 88% (Normal), 79% (Dim)
 - **Vest detection**: 93% (Bright), 91% (Normal), 82% (Dim)
 - Side-view accuracy is ~10 percentage points lower than frontal views.
