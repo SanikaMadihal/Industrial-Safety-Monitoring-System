@@ -50,11 +50,11 @@ Traditional factory safety systems rely on isolated threshold buzzers and period
 - **RESTful API** for latest sensor readings, historical readings, alert listing/resolution, PPE status updates, and PPE compliance logs.
 - **Real-time webcam PPE detection** using OpenCV and YOLOv8-nano, with live annotated video served over MJPEG (`http://localhost:8001/video`).
 - **Interactive multi-page React dashboard**:
-  - **Live Telemetry** (`/`) — real-time gauges and 30-reading history line chart (gas, water, humidity).
-  - **PPE Monitor** (`/ppe`) — live camera feed, compliance KPIs, and helmet/vest/gloves status badges.
-  - **Analytics** (`/analytics`) — average temperature, peak gas level, alert counts, PPE compliance rate, and alert-type breakdown bar chart.
-  - **Zones** (`/zones`) — color-coded factory zone risk cards across gas/fire, thermal, water/humidity, restricted area, PPE compliance, and composite risk.
-  - **Alert Centre** (`/alerts`) — combined alert log and PPE event history table.
+  - **Live Telemetry** (`/`) - real-time gauges and 30-reading history line chart (gas, water, humidity).
+  - **PPE Monitor** (`/ppe`) - live camera feed, compliance KPIs, and helmet/vest/gloves status badges.
+  - **Analytics** (`/analytics`) - average temperature, peak gas level, alert counts, PPE compliance rate, and alert-type breakdown bar chart.
+  - **Zones** (`/zones`) - color-coded factory zone risk cards across gas/fire, thermal, water/humidity, restricted area, PPE compliance, and composite risk.
+  - **Alert Centre** (`/alerts`) - combined alert log and PPE event history table.
 - **Hardware-optional development**: Run the full stack immediately using `backend/simulator.py`.
 - **Portable Windows launcher**: `start_all.bat` launches FastAPI, the simulator, PPE detection, and the React dashboard in separate windows using relative paths (`%~dp0`).
 
@@ -324,7 +324,7 @@ Run each command in its own terminal (activate `.venv` in Python terminals first
    uvicorn main:app --reload --host 0.0.0.0 --port 8000
    ```
 
-2. **Sensor data source** — choose **one**:
+2. **Sensor data source** - choose **one**:
    - **Simulator (no hardware required)**:
      ```bash
      cd backend
@@ -400,7 +400,7 @@ Base URL: `http://localhost:8000` (interactive OpenAPI docs available at `http:/
 
 | Method | Endpoint | Query Params | Description |
 | --- | --- | --- | --- |
-| `GET` | `/api/sensors/latest` | — | Returns the most recent `SensorReading` record (or `{"message": "No data yet"}`) |
+| `GET` | `/api/sensors/latest` | - | Returns the most recent `SensorReading` record (or `{"message": "No data yet"}`) |
 | `GET` | `/api/sensors/history` | `limit` (default `50`) | Returns the most recent `limit` readings ordered newest first |
 
 ### Alerts (`/api/alerts`)
